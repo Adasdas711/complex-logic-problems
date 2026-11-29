@@ -1,6 +1,6 @@
 ---
-id: "R-93-18.01"
-session: 93
+id: "R-95-18.01"
+session: 95
 chapter: 18
 section: 1
 level: 2
@@ -26,8 +26,8 @@ tags: [логические типы]
 =====
 
 ---
-id: "R-99-18.01"
-session: 99
+id: "R-101-18.01"
+session: 101
 chapter: 18
 section: 1
 level: 3
@@ -55,8 +55,8 @@ tags: [логические типы, диагностика]
 =====
 
 ---
-id: "R-93-18.02"
-session: 93
+id: "R-95-18.02"
+session: 95
 chapter: 18
 section: 2
 level: 2
@@ -82,8 +82,8 @@ tags: [эмпирические предметы]
 =====
 
 ---
-id: "R-99-18.02"
-session: 99
+id: "R-101-18.02"
+session: 101
 chapter: 18
 section: 2
 level: 3
@@ -110,8 +110,8 @@ tags: [эмпирические предметы, диагностика]
 =====
 
 ---
-id: "R-93-18.03"
-session: 93
+id: "R-95-18.03"
+session: 95
 chapter: 18
 section: 3
 level: 3
@@ -137,8 +137,8 @@ tags: [абстрактные предметы]
 =====
 
 ---
-id: "R-99-18.03"
-session: 99
+id: "R-101-18.03"
+session: 101
 chapter: 18
 section: 3
 level: 4
@@ -166,8 +166,8 @@ tags: [абстрактные предметы, диагностика]
 =====
 
 ---
-id: "R-93-18.04"
-session: 93
+id: "R-95-18.04"
+session: 95
 chapter: 18
 section: 4
 level: 2
@@ -193,8 +193,8 @@ $b \rightharpoonup a$, а вместе с посылкой — $a \rightleftharp
 =====
 
 ---
-id: "R-99-18.04"
-session: 99
+id: "R-101-18.04"
+session: 101
 chapter: 18
 section: 4
 level: 3
@@ -220,8 +220,8 @@ tags: [индивиды]
 =====
 
 ---
-id: "R-96-18.07"
-session: 96
+id: "R-98-18.07"
+session: 98
 chapter: 18
 section: 7
 level: 3
@@ -247,8 +247,8 @@ tags: [скопления]
 =====
 
 ---
-id: "R-102-18.07"
-session: 102
+id: "R-104-18.07"
+session: 104
 chapter: 18
 section: 7
 level: 4
@@ -276,8 +276,8 @@ tags: [скопления, диагностика]
 =====
 
 ---
-id: "R-96-18.08"
-session: 96
+id: "R-98-18.08"
+session: 98
 chapter: 18
 section: 8
 level: 3
@@ -303,8 +303,8 @@ tags: [состояния]
 =====
 
 ---
-id: "R-102-18.08"
-session: 102
+id: "R-104-18.08"
+session: 104
 chapter: 18
 section: 8
 level: 4
@@ -331,8 +331,8 @@ tags: [состояния, события, диагностика]
 =====
 
 ---
-id: "R-98-18.10"
-session: 98
+id: "R-100-18.10"
+session: 100
 chapter: 18
 section: 10
 level: 2
@@ -358,8 +358,8 @@ tags: [модальные предикаты]
 =====
 
 ---
-id: "R-104-18.10"
-session: 104
+id: "R-106-18.10"
+session: 106
 chapter: 18
 section: 10
 level: 4
@@ -386,8 +386,8 @@ tags: [модальные предикаты, диагностика]
 =====
 
 ---
-id: "R-100-18.13"
-session: 100
+id: "R-102-18.13"
+session: 102
 chapter: 18
 section: 13
 level: 3
@@ -413,8 +413,8 @@ tags: [фатализм]
 =====
 
 ---
-id: "R-106-18.13"
-session: 106
+id: "R-108-18.13"
+session: 108
 chapter: 18
 section: 13
 level: 4
@@ -440,8 +440,8 @@ $x$ — «метеорит упал на город». Студент переш
 =====
 
 ---
-id: "R-100-18.14"
-session: 100
+id: "R-102-18.14"
+session: 102
 chapter: 18
 section: 14
 level: 3
@@ -467,8 +467,8 @@ $\urcorner M(a \downarrow x)$ — по определению $(\urcorner\mathrm
 =====
 
 ---
-id: "R-106-18.14"
-session: 106
+id: "R-108-18.14"
+session: 108
 chapter: 18
 section: 14
 level: 4
@@ -494,8 +494,8 @@ tags: [модальные операторы, диагностика]
 =====
 
 ---
-id: "R-100-18.15"
-session: 100
+id: "R-102-18.15"
+session: 102
 chapter: 18
 section: 15
 level: 3
@@ -521,8 +521,8 @@ tags: [актуальное и потенциальное]
 =====
 
 ---
-id: "R-106-18.15"
-session: 106
+id: "R-108-18.15"
+session: 108
 chapter: 18
 section: 15
 level: 4
@@ -548,8 +548,8 @@ tags: [актуальное и потенциальное, диагностик�
 =====
 
 ---
-id: "R-102-18.17"
-session: 102
+id: "R-104-18.17"
+session: 104
 chapter: 18
 section: 17
 level: 3
@@ -575,8 +575,8 @@ tags: [отношения]
 =====
 
 ---
-id: "R-108-18.17"
-session: 108
+id: "R-110-18.17"
+session: 110
 chapter: 18
 section: 17
 level: 4
@@ -593,7 +593,7 @@ tags: [отношения, диагностика]
 
 ## Ответ
 
-По § 17 $(a?Rb) \equiv Df.{\sim}(aRb) \wedge {\sim}(a \urcorner Rb)$: нужен и второй член; ${\sim}(aRb)$ истинно и тогда, когда верно $a \urcorner Rb$.
+По § 17 (с. 77–78) $(a?Rb) \equiv Df.{\sim}(aRb) \wedge {\sim}(a \urcorner Rb)$: пропущен второй член; ${\sim}(aRb)$ истинно и тогда, когда верно $a \urcorner Rb$.
 
 ## Решение
 
@@ -602,8 +602,8 @@ tags: [отношения, диагностика]
 =====
 
 ---
-id: "R-105-18.21"
-session: 105
+id: "R-107-18.21"
+session: 107
 chapter: 18
 section: 21
 level: 3
@@ -629,8 +629,8 @@ tags: [существование отношений]
 =====
 
 ---
-id: "R-105-18.22"
-session: 105
+id: "R-107-18.22"
+session: 107
 chapter: 18
 section: 22
 level: 3
@@ -656,8 +656,8 @@ $10 - 3 \rightleftharpoons 7$; первое — «числа $10 - 3$ и $7$ т�
 =====
 
 ---
-id: "R-106-18.25"
-session: 106
+id: "R-108-18.25"
+session: 108
 chapter: 18
 section: 25
 level: 3
@@ -683,8 +683,8 @@ tags: [непрерывность]
 =====
 
 ---
-id: "R-107-18.26"
-session: 107
+id: "R-109-18.26"
+session: 109
 chapter: 18
 section: 26
 level: 3
@@ -710,8 +710,8 @@ tags: [начало и конец ряда]
 =====
 
 ---
-id: "R-107-18.27"
-session: 107
+id: "R-109-18.27"
+session: 109
 chapter: 18
 section: 27
 level: 3
@@ -737,8 +737,8 @@ tags: [интервал]
 =====
 
 ---
-id: "R-107-18.28"
-session: 107
+id: "R-109-18.28"
+session: 109
 chapter: 18
 section: 28
 level: 3
@@ -764,8 +764,8 @@ $l\{g, h, \alpha\} < l\{e, f, \alpha\}$.
 =====
 
 ---
-id: "R-107-18.29"
-session: 107
+id: "R-109-18.29"
+session: 109
 chapter: 18
 section: 29
 level: 3
@@ -791,8 +791,8 @@ tags: [абстрактные ряды]
 =====
 
 ---
-id: "R-108-18.30"
-session: 108
+id: "R-110-18.30"
+session: 110
 chapter: 18
 section: 30
 level: 3
@@ -818,8 +818,8 @@ $A$ бесконечно протяжён; для абстрактного ря�
 =====
 
 ---
-id: "R-109-18.32"
-session: 109
+id: "R-111-18.32"
+session: 111
 chapter: 18
 section: 32
 level: 3
@@ -845,8 +845,8 @@ tags: [существование структуры]
 =====
 
 ---
-id: "R-109-18.33"
-session: 109
+id: "R-111-18.33"
+session: 111
 chapter: 18
 section: 33
 level: 3
@@ -872,8 +872,8 @@ tags: [протяжённость структуры]
 =====
 
 ---
-id: "R-110-18.34"
-session: 110
+id: "R-112-18.34"
+session: 112
 chapter: 18
 section: 34
 level: 3
