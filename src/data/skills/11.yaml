@@ -1,0 +1,28 @@
+# Глава 11 «Логика существования» (с. 161–167). Основа — перечень проверяющего V08 (/home/claude/reports/skills/11.yaml); уточнён и дополнен исправителем A7 по изображениям страниц PDF 162–168.
+skills:
+  # § 1 (с. 161)
+  - {id: 11-EU, kind: definition, label: "§ 1: E, U", section: 1, page: 161, statement: "E — простой предикат существования, U — универсальности; логически взаимозаменимы, E категорически сильнее U; экзистенциальные высказывания", errors: ["считать E и U дедуктивно эквивалентными"]}
+  - {id: 11-abbr, kind: definition, label: "сокращения b(a)", section: 1, page: 161, statement: "a ← b, a ¬← b, a? ← b — b(a), ¬b(a), ?b(a)", errors: ["c(d) для c ← d", "¬b(a) для ∼(a ← b)"]}
+  # § 2 Система S^e_n (с. 162–163)
+  - {id: 11-AI, kind: axiom, label: "AI.1–4", section: 2, page: 162, statement: "E(a¹,…,aⁿ) ⊣⊢ E(a¹)·…·E(aⁿ); ¬E(a¹,…,aⁿ) ⊣⊢ ¬E(a¹) ∨ … ∨ ¬E(aⁿ)"}
+  - {id: 11-AII, kind: axiom, label: "AII.1–3", section: 2, page: 162, statement: "E(a)αE(a ↓ b) ⊢ E(aα ↓ b), α — ¬, ?, ∼ (aα ↓ b — сокращение a ↓ (a α ← b), D1 § 3 гл. 9)", errors: ["разные знаки α в посылке и заключении"]}
+  - {id: 11-AIII, kind: axiom, label: "AIII.1–2", section: 2, page: 162, statement: "(∃a)E(a) ⊢ E(a); ∼E(a) ⊢ (∀a)∼E(a)", errors: ["∃ вместо ∀ в AIII.2"]}
+  - {id: 11-AIV, kind: axiom, label: "AIV.1–5", section: 2, page: 162, statement: "U(a) ⊣⊢ ¬E(∼a); ¬U(a) ⊣⊢ E(∼a); U(a) ⊢ E(a); то же для ↓x", errors: ["∼ вместо ¬", "E(a) ⊢ U(a)"]}
+  - {id: 11-AV, kind: axiom, label: "AV.1–2", section: 2, page: 162, statement: "⊢ ¬E(∼aa); ⊢ ¬E(aã)", errors: ["смешение ∼a и ã"]}
+  - {id: 11-AVI, kind: axiom, label: "AVI.1–4 (с. 163, вторая группа «A IV»)", section: 2, page: 163, statement: "(∃a)x ⊣⊢ E(a ↓ x); (¬∃a)x ⊣⊢ ¬E(a ↓ x); E не входит в x", errors: ["нарушение условия «E не входит в x»", "∼E вместо ¬E"]}
+  - {id: 11-AVII, kind: axiom, label: "AVII.1–6", section: 2, page: 163, statement: "E(ab) ⊢ E(a)E(b); E(a ∨ b) ⊣⊢ E(a) ∨ E(b); ¬E(a) ∨ ¬E(b) ⊢ ¬E(ab); ¬E(a ∨ b) ⊣⊢ ¬E(a)¬E(b); U(a)E(b) ⊢ E(ab); U(a ∨ b) ⊢ U(a) ∨ E(b); то же для ↓x", errors: ["обращение AVII.1 (MT2 § 6)", "AVII.1 для a ∨ b"]}
+  - {id: 11-AVIII, kind: axiom, label: "AVIII.1–7", section: 2, page: 163, statement: "x ⊢ E(↓x); U(↓x) ⊢ x; E(↓x) ⊣⊢ E(a ↓ x) (a свободно в x); E(a ↓ x) ⊢ E(a); ¬E(a) ⊢ ¬E(a ↓ x); ?E(a) ⊢ ∼E(a ↓ x) (E не входит в x)", errors: ["AVIII.3 при a, не входящем в x", "обращение AVIII.5", "¬E вместо ∼E в AVIII.7"]}
+  - {id: 11-R1, kind: rule, label: "R1 S^e_n", section: 2, page: 163, statement: "если ⊢ x, то ⊢ U(↓x); производные правила с R^d1, R^d3", errors: ["применение к недоказуемой x"]}
+  - {id: 11-der, kind: method, label: "выводы в S^e_n", section: 2, page: 162, statement: "выводы со схемами AI–AVIII и S¹ (R1–R3), R^d1: x ⊢ E(a), (∃a)x ⊢ E(a), ¬E(a) ⊢ (¬∃a)x, индукции по длине склейки и дизъюнкции"}
+  # § 3 (с. 164)
+  - {id: 11-T, kind: theorem, label: "T1–T25 § 3", section: 3, page: 164, statement: "выводы T1, T2, T13, T15, T16, T19, T21; чтение T5–T7", errors: ["обращение T5", "перестановка a и b в T6"]}
+  # § 4 (с. 164–165)
+  - {id: 11-MT1-4, kind: metatheorem, label: "MT1 § 4", section: 4, page: 164, statement: "⊢ U(a) доказуема е. т. е. a* — тавтология (для a = ↓x — x тавтология / ⊢ x)", errors: ["разным терминам — одно высказывание"]}
+  # § 5 (с. 165)
+  - {id: 11-5, kind: method, label: "§ 5", section: 5, page: 165, statement: "кванторы заменяются бескванторными формулами с E (AIII, AVI); αE(a), αU(a) элиминируются лишь при a ⇌ (b ↓ x)", errors: ["элиминация E(a) для простого a"]}
+  # § 6 (с. 165–166)
+  - {id: 11-int, kind: interpretation, label: "пп. 1–13 § 6", section: 6, page: 165, statement: "значения терминов и E, U; п. 5 — неопределённость ab; п. 10 — E и возможность значения 1; пп. 11, 12 — равнозначности", errors: ["ab = 1 при a = b = 1", "обращение п. 8"]}
+  - {id: 11-MT-6, kind: metatheorem, label: "MT1, MT2 § 6", section: 6, page: 166, statement: "доказуемые — тавтологии; E(a)E(b) ⊢ E(ab), ¬E(ab) ⊢ ¬E(a) ∨ ¬E(b), ∼E(ab) ⊢ ∼E(a) ∨ ∼E(b) и др. недоказуемы"}
+  # § 7 (с. 167)
+  - {id: 11-Sec, kind: axiom, label: "S^e_c § 7", section: 7, page: 167, statement: "классический случай: AI.1–4; E(a)∼E(a ↓ x) ⊢ E(a ↓ ∼x) вместо AII; AIII.1; AIV*.1–3 с ∼; ⊢ ∼E(∼aa); AVI.1–2; замена шестой схемы AVII; R1", errors: ["¬ в S^e_c", "ссылка на AIII.2, AVI.3 как на аксиомы S^e_c"]}
+  - {id: 11-transfer, kind: method, label: "перенос S^e_n ↔ S^e_c", section: 7, page: 167, statement: "соответствие AIV ↔ AIV*, T13/T15 и их классических аналогов; производные правила в S^e_c"}

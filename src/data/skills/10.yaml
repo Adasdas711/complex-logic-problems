@@ -1,0 +1,36 @@
+# Глава 10 «Логика классов» (с. 149–160). Основа — перечень проверяющего V08 (/home/claude/reports/skills/10.yaml); уточнён и дополнен исправителем A7 по изображениям страниц PDF 150–161.
+skills:
+  # § 1 Классы (с. 149)
+  - {id: 10-alph, kind: definition, label: "алфавит § 1", section: 1, page: 149, statement: "∈ — двухместный простой предикат включения индивида в класс; ⊂ — включения класса в класс; K — классообразующий оператор, не термин; записи (a, Kb) ← (∈) — a ∈ Kb, (Ka, Kb) ← (⊂) — Ka ⊂ Kb", errors: ["Ka ∈ Kb вместо Ka ⊂ Kb", "K считают термином"]}
+  - {id: 10-D1-1, kind: definition, label: "D1 § 1", section: 1, page: 149, statement: "если a — субъект, то Ka — термин класса («класс a»); термин класса — субъект", errors: ["Ka считают предикатом", "K перед высказыванием или предикатом"]}
+  # § 2 Система S¹_k (с. 149–151)
+  - {id: 10-A1, kind: axiom, label: "A1 S¹_k", section: 2, page: 150, statement: "(∃a)(a ∈ Kb) ⊢ (∃b)(b ∈ Ka)", errors: ["обращение с ∀", "квантор при прежней букве"]}
+  - {id: 10-A2-3, kind: axiom, label: "A2, A3 S¹_k", section: 2, page: 150, statement: "∼(a ∈ Kb) ⊢ (a ∈ K∼b); (a ∈ K∼b) ⊢ ∼(a ∈ Kb); с подстановкой ∼b и R1: (a ∈ Kb) ⊣⊢ ∼(a ∈ K∼b)", errors: ["отрицание переносят на индивид"]}
+  - {id: 10-A4, kind: axiom, label: "A4 S¹_k", section: 2, page: 150, statement: "(a ∈ Kb)(∀b)(b ∈ Kc) ⊢ (a ∈ Kc)", errors: ["неравномерная подстановка средней буквы"]}
+  - {id: 10-A5, kind: axiom, label: "A5 S¹_k", section: 2, page: 150, statement: "⊢ (a ∈ K(a ∨ b))", errors: ["индивид — второй член дизъюнкции"]}
+  - {id: 10-A6-7, kind: axiom, label: "A6, A7 S¹_k", section: 2, page: 150, statement: "(∀a)(a ∈ Kb) ⊢ (Ka ⊂ Kb) и обратная", errors: ["(Ka ⊂ Kb) ⊢ (∀b)(b ∈ Ka)"]}
+  - {id: 10-R1-5, kind: rule, label: "R1–R5 замены терминов", section: 2, page: 150, statement: "R1 ∼∼a ↔ a; R2 ab → ba; R3 a ↔ aa; R4 перегруппировка склейки; R5 ∼(ab) ↔ ∼a ∨ ∼b — если S¹_k строится независимо от теории терминов", errors: ["R3 для a ∨ a", "R5 как ∼a∼b", "перестановка членов ∨"]}
+  - {id: 10-T1-2, kind: theorem, label: "T1, T2 S¹_k", section: 2, page: 150, statement: "транзитивность с ∀ и с ∃; выводятся из A4 средствами S^s_cq (T17, T19, A3, R1, R2 гл. 7)"}
+  - {id: 10-T3-4, kind: theorem, label: "T3, T4 S¹_k", section: 2, page: 150, statement: "(∀a)(a ∈ Kb) ⊣⊢ (∀∼b)∼(∼b ∈ Ka)", errors: ["квантор при ∼a, класс b"]}
+  - {id: 10-T5-7, kind: theorem, label: "T5–T7 S¹_k", section: 2, page: 150, statement: "⊢ ab ∈ Ka; ⊢ Ka ⊂ K(a ∨ b); ⊢ K(ab) ⊂ Ka"}
+  - {id: 10-der, kind: method, label: "выводы в S¹_k", section: 2, page: 150, statement: "выводы с A2–A7, T1–T3 и средствами S¹, S^s_cq: (a ∈ Kb)(Kb ⊂ Kc) ⊢ (a ∈ Kc), (Ka ⊂ Kb)(Kb ⊂ Kc) ⊢ (Ka ⊂ Kc), (a ∈ Kb)(∀b)∼(b ∈ Kc) ⊢ (a ∈ K∼c) и т. п.; производные правила и индукция по длине цепочки"}
+  - {id: 10-int, kind: interpretation, label: "интерпретация пп. 1–6", section: 2, page: 150, statement: "пп. 1–3 (Федина): значения a ∈ K∼b, ∼b ∈ K∼a, b ∈ Ka, a ∈ Kc; п. 4 a ∈ K(a ∨ b), ab ∈ Ka — 1; п. 5 (∀a)(a ∈ Kb) ≡ Ka ⊂ Kb; п. 6 замены сохраняют значение", errors: ["при a ∈ Kb = 0 значение a ∈ Kc считают определённым", "из a ∈ Kb = 1 выводят значение ∼a ∈ Kb"]}
+  - {id: 10-MT1-2, kind: metatheorem, label: "MT1 § 2 и замечание с. 151", section: 2, page: 151, statement: "доказуемые в S¹_k формулы — тавтологии; недоказуемость нетавтологий; при (a ⇀ b) ⊢ (∀b)(b ∈ Ka) и обратной часть схем зависима", errors: ["обращение MT1"]}
+  # § 3 Система S²_k (с. 151)
+  - {id: 10-A14, kind: axiom, label: "A¹4", section: 3, page: 151, statement: "(∀a)x(b ∈ Ka) ⊢ y, y — из x заменой a на b везде; A4 — следствие A¹4", errors: ["замена не во всех вхождениях", "нет члена b ∈ Ka"]}
+  - {id: 10-A24, kind: axiom, label: "A²4", section: 3, page: 151, statement: "x(b ∈ Ka) ⊢ (∃a)y, y — из x заменой b на a везде; (b ∈ Kc)(b ∈ Ka) ⊢ (∃a)(a ∈ Kc)", errors: ["∀ вместо ∃", "неполная замена"]}
+  - {id: 10-der2, kind: method, label: "выводы в S²_k", section: 3, page: 151, statement: "выводы с A¹4, A²4 и средствами S^s_cq; (∀a)x(b ∈ Ka) ⊢ (∃a)x при b, не входящем в x; переименование в выводах"}
+  # § 4 Силлогистика классов (с. 152–156)
+  - {id: 10-Ssk, kind: axiom, label: "A1–A13, R1–R4 S^s_k", section: 4, page: 152, statement: "частичная система S^s_k: A1–A8 общей логики и кванторов, A9–A13 классов; R1 замена, R2 транзитивность, R3 соединение, R4 ∼∼"}
+  - {id: 10-D1-4, kind: definition, label: "D1 § 4, коды 1a–5d", section: 4, page: 152, statement: "простой категорический силлогизм; коды посылок 1a–4d и заключений 5a–5d", errors: ["разметка букв заключений как у посылок", "совпадающие члены посылки"]}
+  - {id: 10-MT1-4, kind: metatheorem, label: "MT1 § 4, 512/256", section: 4, page: 153, statement: "тавтологичный простой силлогизм доказуем; 512 силлогизмов, 256 с точностью до A4"}
+  - {id: 10-Rs12, kind: rule, label: "R*1, R*2", section: 4, page: 153, statement: "сохранение значения 0 при замене 5b→5a, 5d→5c и ia→ib, ic→id", errors: ["обратное направление замен"]}
+  - {id: 10-Rs3-L, kind: theorem, label: "R*3, L1–L5", section: 4, page: 154, statement: "R*3: x ⊣⊢ y ⇒ ∼y ⊣⊢ ∼x; L1–L5", errors: ["смешение L1 и L4"]}
+  - {id: 10-T1-19, kind: theorem, label: "модусы T1–T19", section: 4, page: 155, statement: "19 модусов с основаниями; остальные простые силлогизмы недоказуемы (с. 156)", errors: ["оценка по кванторам без учёта места среднего термина"]}
+  - {id: 10-D2-MT2, kind: metatheorem, label: "D2, MT2 § 4", section: 4, page: 156, statement: "категорический силлогизм с n ≥ 2 посылками; доказуемость тавтологий индукцией по n"}
+  # § 5–9
+  - {id: 10-5, kind: axiom, label: "§ 5", section: 5, page: 157, statement: "(a ← (x↓)) ⊣⊢ (a ∈ K(sc ↓ x))", errors: ["K перед высказыванием или предикатом"]}
+  - {id: 10-6, kind: axiom, label: "A1, T1 § 6", section: 6, page: 157, statement: "⊢ a ∈ Kb — допущение совпадения областей значения простых субъектов; с R^k1 даёт (∀a)(a ← b) ⊢ (c ← b) и (c ← b) ⊢ (∃a)(a ← b)", errors: ["без A1 опускают член c ∈ Ka"]}
+  - {id: 10-7, kind: definition, label: "D1, D*1, MT1 § 7", section: 7, page: 158, statement: "kl и K; определение с переменной; MT1 только для терминов, не зависящих от kl"}
+  - {id: 10-8, kind: definition, label: "D1, D*1 § 8", section: 8, page: 159, statement: "нормальный класс; утверждения A, B; на место a нельзя подставлять nk и термины, определяемые через nk"}
+  - {id: 10-9, kind: axiom, label: "D1, A1–A3 § 9", section: 9, page: 160, statement: "термины классов; дополнение, сумма, произведение; A1–A3", errors: ["¯(Ka) как K ã", "снятие скобок без n-членной формы"]}

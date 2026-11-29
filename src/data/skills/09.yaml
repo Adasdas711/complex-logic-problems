@@ -1,0 +1,52 @@
+# Глава 9 «Теория терминов» (с. 137–148). Основа — перечень проверяющего V08 (/home/claude/reports/skills/09.yaml); уточнён и дополнен исправителем A6 по изображениям с. 137–148 (а также 67, 70, 99, 135, 150).
+skills:
+  # § 1 Термины (с. 137–139)
+  - {id: 09-alph, kind: definition, label: "алфавит § 1", section: 1, page: 137, statement: "простые предикаты и субъекты; sc — универсальный субъект («объект»), pc — универсальный предикат («признак»); ⇀ — двухместный предикат включения терминов по значению (простой предикат)"}
+  - {id: 09-D1, kind: definition, label: "D1 § 1 (предикат)", section: 1, page: 137, statement: "пп. 1–6: простые; (a¹·…·aⁿ), (a¹∨…∨aⁿ), (·(…)), (∨(…)); ∼a, ã; a↓x; x↓; «лишь в силу 1–5»", errors: ["считать (a¹,…,aⁿ) предикатом"]}
+  - {id: 09-D2, kind: definition, label: "D2 § 1 (субъект)", section: 1, page: 138, statement: "пп. 1–7, в том числе (a¹,…,aⁿ) из субъектов, ↓x, [a] (a — субъект или предикат)", errors: ["применять ↓ к термину, а не к высказыванию"]}
+  - {id: 09-D3, kind: definition, label: "D3 § 1", section: 1, page: 138, statement: "субъекты и предикаты (и только они) суть термины; разбор по последнему применённому пункту"}
+  - {id: 09-neg, kind: definition, label: "∼a и ã (с. 138)", section: 1, page: 138, statement: "∼a — «не-a» (стол — не-стол); ã — противоположный предмет (знание — незнание)", errors: ["смешивать ∼a и ã"]}
+  - {id: 09-ab, kind: definition, label: "(ab) и (·(a, b)) (с. 138–139)", section: 1, page: 138, statement: "(ab) — предмет, называемый и a, и b; (·(a, b)) — «каждый из», смысл лишь в составе высказывания; термины разного типа (аналогично (a∨b) и (∨(a, b)))", errors: ["отождествлять (ab) и (·(a, b))"]}
+  - {id: 09-down, kind: definition, label: "↓-термины", section: 1, page: 137, statement: "↓x — «тот факт, что x»; x↓ — «такой, что x»; a↓x — «a, такой, что x»"}
+  - {id: 09-inc, kind: definition, label: "a ⇀ b (с. 139)", section: 1, page: 139, statement: "полная форма ([a], [b]) ← (⇀); a ⇀ b — «b есть a»: каждый предмет b может быть назван a", errors: ["читать «a есть b»"]}
+  - {id: 09-D4, kind: definition, label: "D4 § 1", section: 1, page: 139, statement: "a ⇌ b — сокращение для (a⇀b)(b⇀a)", errors: ["записывать «b есть a» как a ⇌ b"]}
+  # § 2 Общая теория терминов S¹_t (с. 139–141)
+  - {id: 09-AI-t, kind: axiom, label: "AI.1–12 S¹_t", section: 2, page: 139, statement: "∼∼a ⇌ a; a ⇀ ab; ab ⇀ ba; перестановка скобок; ∼(ab) ⇌ ∼a∨∼b; контрапозиция; транзитивность; (a⇀c)(b⇀c) → (ab⇀c); (a⇀b) → ∼(∼a⇀b); схемы с ã", errors: ["обращать AI.6"]}
+  - {id: 09-T-t, kind: theorem, label: "T1–T9 S¹_t", section: 2, page: 140, statement: "a∨b ⇀ a; a ⇀ a; aa ⇀ a; (ad⇀c)→(a⇀c); T5, T6, T7, T8; a ⇀ a∨∼bb"}
+  - {id: 09-deriv-t, kind: method, label: "выводы в S¹_t", section: 2, page: 140, statement: "R^d3 (с. 70), выделение члена по A3/T1 S¹ и R^d1 (с. 67), переход от ⊢x и ⊢(x→y) к ⊢y по S^i_if (как шаг 5 на с. 147)"}
+  - {id: 09-MT1-t, kind: metatheorem, label: "MT1 § 2", section: 2, page: 140, statement: "в доказуемой ⊢ (a⇀b) есть общий термин; рассуждение по аксиомам 1–8", errors: ["тавтология без общего термина считается доказуемой"]}
+  - {id: 09-MT23-t, kind: metatheorem, label: "MT2, MT3 § 2", section: 2, page: 141, statement: "a⇀b ≡ b⊃a; доказуемые формулы — тавтологии; тавтология с общим термином доказуема", errors: ["проверять a⊃b вместо b⊃a"]}
+  - {id: 09-AII-t, kind: axiom, label: "AII.1–3 S¹_t", section: 2, page: 141, statement: "(a¹,…,aⁿ) ⇌ b (расстановка скобок); (a⇀b)(c⇀d) ⇄ ((a, c) ⇀ (b, d))", errors: ["составлять пары из терминов разных включений"]}
+  - {id: 09-AIII-t, kind: axiom, label: "AIII.1–2 S¹_t", section: 2, page: 141, statement: "(∀a)x(∃b)∼x → ∼(a⇀b); (a⇌b) → (x→y), y — замена вхождения a на b", errors: ["заменять при одном a⇀b вместо a⇌b"]}
+  # § 3 Теория субъектно-предикатных терминов S²_t (с. 141–145)
+  - {id: 09-AI12-2t, kind: axiom, label: "AI.1–2 S²_t", section: 3, page: 142, statement: "(a⇀b)(∀a)(aα←c) ⊢ (∀b)(bα←c); (a⇀b)(∃b)(bα←c) ⊢ (∃a)(aα←c)", errors: ["переносить «все» от частного к общему"]}
+  - {id: 09-AI3-5, kind: axiom, label: "AI.3–5 S²_t", section: 3, page: 142, statement: "(a⇀b)(c←b) ⊢ (c←a); (a⇀b)(c¬←a) ⊢ (c¬←b); (a⇀b)(c?←a) ⊢ ∼(c←b)", errors: ["обращать AI.3", "обращать AI.4", "получать из AI.5 внутреннее отрицание"]}
+  - {id: 09-T16-2t, kind: theorem, label: "T1–T6 S²_t", section: 3, page: 142, statement: "следствия для (bc), (b∨c) с ←, ¬←, ∼"}
+  - {id: 09-AII-2t, kind: axiom, label: "AII.1–2 S²_t", section: 3, page: 142, statement: "⊢ ∼(a←(∼bb)); ⊢ (a←b)∨(a←∼b)"}
+  - {id: 09-AIII15, kind: axiom, label: "AIII.1–5 S²_t", section: 3, page: 142, statement: "(·(b, c)), (∨(b, c)) в позиции предиката и субъекта; b̃ и ¬ (AIII.5)", errors: ["путать AIII.1 (предикат) и AIII.2 (субъект)", "применять AIII.1 к (bc)"]}
+  - {id: 09-AIII615, kind: axiom, label: "AIII.6–15 S²_t", section: 3, page: 142, statement: "кванторы при (ab) и (a∨b)", errors: ["заменять ∀ на ∃ в посылке AIII.14"]}
+  - {id: 09-T711, kind: theorem, label: "T7–T11 S²_t", section: 3, page: 143, statement: "⊢ ∼(a←(b̃b)); T8, T9 (из AIII.5 и T4, T6 S^s_p); T10; T11 (из AIII.5 и T8 S^5_p)"}
+  - {id: 09-rej, kind: method, label: "с. 143–144", section: 3, page: 143, statement: "аналоги T8, T11 для ∼b неприемлемы; поэтому не принимается ⊢ (a←b)(a←c) → (a←(bc)) (через AII.1 и S⁵)"}
+  - {id: 09-AIV, kind: axiom, label: "AIV.1–9", section: 3, page: 144, statement: "↓-термины: перестановка условий, a ⇀ a↓x, факты и предикаты «такой, что»", errors: ["опускать ограничение AIV.3"]}
+  - {id: 09-AIV3, kind: axiom, label: "AIV.3 с ограничением", section: 3, page: 144, statement: "⊢ (a↓x ⇀ a), где a не входит свободно в x или ⊢ x доказуема"}
+  - {id: 09-D1-3, kind: definition, label: "D1 § 3", section: 3, page: 144, statement: "aα↓b — сокращение для a↓(aα←b), bα↓a — для b↓(aα←b); sc↓b — «объект, имеющий b», pc↓a — «признак, которым обладает a»"}
+  - {id: 09-AV, kind: axiom, label: "AV.1–6", section: 3, page: 144, statement: "AV.1–4 (∼a и pc); AV.5–6: различие по признаку исключает включение (α, β различны)", errors: ["применять AV.5–6 при α = β"]}
+  - {id: 09-AVI, kind: axiom, label: "AVI.1–6", section: 3, page: 144, statement: "pc ⇀ a (a — предикат), sc ⇀ a (a — субъект), sc↓(pc↓a) ⇀ a, …", errors: ["применять AVI.1 к субъекту, AVI.2 к предикату"]}
+  - {id: 09-AVII, kind: axiom, label: "AVII.1–2", section: 3, page: 145, statement: "(∀a)((aβ↓b)α←c) ⊣⊢ (∀(aβ↓b))((aβ↓b)α←c)"}
+  - {id: 09-AVIII, kind: axiom, label: "AVIII.1–2", section: 3, page: 145, statement: "(∀a)x(∀(a↓x))y ⊢ (∀a)y; (∃a)x(∀(a↓x))y ⊢ (∃a)y", errors: ["опускать член (∀a)x"]}
+  # § 4 Силлогистика предикатов (с. 145–146)
+  - {id: 09-syl-A1, kind: axiom, label: "A1 § 4", section: 4, page: 145, statement: "(∃a)(a←b) ⊣⊢ (∃(sc↓b))((sc↓b)←(pc↓a)); одна для обоих случаев"}
+  - {id: 09-syl-A2, kind: axiom, label: "A2 § 4 (неклассическая)", section: 4, page: 145, statement: "два кванторных члена с sc β↓b, sc γ↓b и ¬←; α, β, γ различны", case: nonclassical, errors: ["допускать β = γ", "применять A*2 в неклассическом случае"]}
+  - {id: 09-syl-As2, kind: axiom, label: "A*2 § 4 (классическая)", section: 4, page: 145, statement: "(∀a)(a←b) ⊣⊢ (∀(sc∼↓b))∼((sc∼↓b)←(pc↓a)); силлогистика предикатов громоздка, фактически рассматривают силлогистику классов (с. 146)", case: classical}
+  # § 5 Определения (с. 146–147)
+  - {id: 09-def-cond, kind: definition, label: "определение и условия с. 146", section: 5, page: 146, statement: "соглашение считать a¹,…,aⁿ терминами, для которых верны x¹,…,x^m; для каждого aⁱ верны aⁱ⇀b¹,…,aⁱ⇀b^k и b¹∨…∨b^k⇀aⁱ", errors: ["забывать условие b¹∨…∨b^k ⇀ a"]}
+  - {id: 09-def-case, kind: definition, label: "случаи 1, 2 (с. 146)", section: 5, page: 146, statement: "случай 1 — один термин (простейший вариант a⇀b, b⇀a; рекурсивные определения 1–3); случай 2 — одновременное определение нескольких терминов"}
+  - {id: 09-def-cons, kind: method, label: "следствия из определений (с. 146–147)", section: 5, page: 146, statement: "принятые утверждения определения доказуемы; образец вывода ⊢ (∀a)(a←c) из a ⇌ b↓c"}
+  - {id: 09-def-var, kind: rule, label: "определения с переменными (с. 147)", section: 5, page: 147, statement: "на место a¹,…,aⁿ нельзя подставлять b и термины, содержащие b или определяемые через b", errors: ["подставлять термин, содержащий определяемый"]}
+  # § 6 Логически взаимозаменимые предикаты (с. 147–148)
+  - {id: 09-D1-6a, kind: definition, label: "D1 § 6, первый список", section: 6, page: 147, statement: "формулы 1–6 с ¬ и ?; αa — a, ∼a или ã", errors: ["αa — только a или ∼a"]}
+  - {id: 09-D1-6b, kind: definition, label: "D1 § 6, второй список", section: 6, page: 148, statement: "формулы 1–4 с внешним отрицанием ∼ (с. 148)"}
+  - {id: 09-L6-use, kind: method, label: "следствия взаимозаменимости", section: 6, page: 147, statement: "из формулы 1 и T8, T10 S^5_p — ⊢ ∼((a←b)(a←c)), ⊢ ∼((a←b)(a?←c)); взаимозаменимые и дедуктивно связанные предикаты — один из них ничему не приписывается"}
+  - {id: 09-ops6, kind: definition, label: "операторы (с. 148)", section: 6, page: 148, statement: "аналогичные отношения — для конъюнкции и слабой дизъюнкции: xy ⊢ x∨y, ∼(x∨y) ⊢ ∼(xy), …; кванторы ∀, ∃ связаны и взаимозаменимы в неклассическом случае"}
+  # § 7 Логические термины (с. 148)
+  - {id: 09-7, kind: definition, label: "§ 7 логические термины", section: 7, page: 148, statement: "термины существования, модальностей, классов, отношений и т. д.; правила для них не сводимы к правилам для операторов; их свойства устанавливает логика", errors: ["считать логическим всякий термин, встречающийся в логике"]}
